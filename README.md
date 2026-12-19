@@ -276,7 +276,7 @@ All required dependencies are listed in `requirements.txt`.
 Open a terminal and execute:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/breast-cancer-interpretable-model.git
+git clone https://github.com/KushTrip/breast-cancer-interpretable-model.git
 ```
 
 Navigate to the project directory:
@@ -284,8 +284,6 @@ Navigate to the project directory:
 ```bash
 cd breast-cancer-interpretable-model
 ```
-
-Replace `YOUR_USERNAME` with your GitHub username.
 
 ### Step 2: Create a virtual environment
 
