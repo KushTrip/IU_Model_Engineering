@@ -268,78 +268,49 @@ All required dependencies are listed in `requirements.txt`.
 
 - Python 3.13.x
 - Visual Studio Code or another Jupyter-compatible environment
-- Git
 - The repository files
 
-### Step 1: Clone the repository
-
-Open a terminal and execute:
-
-```bash
-git clone https://github.com/KushTrip/breast-cancer-interpretable-model.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd breast-cancer-interpretable-model
-```
+### Step 1: Download this Github repository folder and open it in Visual Studio Code
 
 ### Step 2: Create a virtual environment
+Open the VS Code terminal:
 
-Create an isolated Python environment:
+Terminal → New Terminal
+
+enter these commands one at a time:
+
+a. Create an isolated Python environment:
 
 ```bash
 python -m venv .venv
 ```
 
-Activate it on Windows PowerShell:
+b. Activate it on Windows PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-For Windows Command Prompt:
-
-```cmd
-.venv\Scripts\activate.bat
-```
-
-For macOS or Linux:
-
-```bash
-source .venv/bin/activate
-```
-
 ### Step 3: Install the dependencies
 
-Upgrade pip:
+a. Upgrade pip:
 
 ```bash
 python -m pip install --upgrade pip
 ```
 
-Install the packages:
+b. Install the packages:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-### Step 4: Register the Jupyter kernel
-
-```bash
-python -m ipykernel install --user --name breast-cancer-env --display-name "Python (Breast Cancer Project)"
-```
-
 ### Step 5: Open the project in Visual Studio Code
 
-1. Open Visual Studio Code.
-2. Select **File → Open Folder**.
-3. Open the `breast-cancer-interpretable-model` folder.
-4. Open `notebooks/01_data_understanding.ipynb`.
-5. Select the **Python (Breast Cancer Project)** kernel.
-6. Execute the notebook cells sequentially.
-7. Repeat the process for `02_preparation_modelling_evaluation.ipynb`.
+1. Open `notebooks/01_data_understanding.ipynb`.
+2. Click on **Run all** and Select the **.venv(3.13.9)(Python 3.13.9).venv/Scripts/python.exe** kernel.
+3. All the notebook cells will be executed sequentially.
+4. Repeat the process for `02_preparation_modelling_evaluation.ipynb`.
 
 ### Dataset location
 
@@ -349,19 +320,16 @@ The notebooks expect the dataset at:
 data/raw/data.csv
 ```
 
-Place the supplied CSV file in this directory and use the filename `data.csv`.
-
-For consistent execution in different working directories, the dataset-loading cell in the second notebook uses a relative-path fallback, as described in the repository setup.
+It will already be in the correct location. If it is not, simply place the supplied CSV file in this directory and use the filename `data`.
 
 ## 10. Reproducing the Experiment
 
 To reproduce the experiment:
 
-1. Clone or download the repository.
-2. Install the dependencies in a virtual environment.
-3. Place the dataset in `data/raw/data.csv`.
-4. Execute `01_data_understanding.ipynb` from beginning to end.
-5. Execute `02_preparation_modelling_evaluation.ipynb` from beginning to end.
+1. Download the repository.
+2. Install the dependencies as instructed in the installation steps.
+3. Execute `01_data_understanding.ipynb` from beginning to end.
+4. Execute `02_preparation_modelling_evaluation.ipynb` from beginning to end.
 
 The first notebook performs the data audit and exploratory analysis. The second notebook prepares the data, trains the candidate models, performs cross-validation, examines feature importance, evaluates test-set performance, and conducts error analysis.
 
