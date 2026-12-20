@@ -70,7 +70,7 @@ Potential outliers identified through the IQR method were examined rather than a
 The project is organised into the following directory structure:
 
 ```text
-breast-cancer-interpretable-model/
+IU_Model_Engineering/
 │
 ├── data/
 │   └── raw/
